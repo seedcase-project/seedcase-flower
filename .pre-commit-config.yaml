@@ -19,7 +19,7 @@ repos:
         args: [--assume-in-merge]
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.1
+    rev: v4.20.6
     hooks:
       - id: commitizen
 
@@ -32,6 +32,6 @@ repos:
       - id: typos
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: v0.4.2
+    rev: v0.4.3
     hooks:
       - id: rumdl-fmt # Auto-format
